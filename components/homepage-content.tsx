@@ -54,8 +54,8 @@ export function HomepageContent() {
           </div>
           <div className="overflow-hidden rounded-3xl bg-secondary shadow-xl">
             <img
-              src="/images/player-passport-v1.png"
-              alt="AI-augmented human coach and Player Passport preview"
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Young%20Striker%20Player%20Passport-K68V5WQFaoCjxcdMwOVp18vgyZJrIS.png"
+              alt="A young soccer player dribbles in a stadium beside Alejandro Torres’s Player Passport card"
               className="h-auto w-full object-cover"
             />
           </div>
